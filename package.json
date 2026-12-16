@@ -1,0 +1,9 @@
+{
+  "name": "deepseek-v4-1-flash-1214-uncensored-desktop",
+  "version": "1.2.15",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p tsconfig.json --noEmit"
+  }
+}

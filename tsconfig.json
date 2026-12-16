@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "outDir": "./dist-1214-uncensored",
+    "skipLibCheck": true
+  },
+  "include": [
+    "src/uncensored_profile.ts",
+    "src/batch_dispatcher.ts",
+    "src/context_window.ts",
+    "src/failover_bridge.ts"
+  ]
+}
