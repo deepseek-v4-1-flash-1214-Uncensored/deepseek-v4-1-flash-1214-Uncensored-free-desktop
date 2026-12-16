@@ -4,7 +4,7 @@ Local workstation runtime and multi-provider router for **DeepSeek-V4.1-Flash-12
 
 <p align="center">
 <img width="1200" height="480" alt="images1" src="https://github.com/user-attachments/assets/846fc641-e61c-4641-9437-759f2f1a99fd" />
-![Uploading images2.png…]()
+<img width="1532" height="1026" alt="images2" src="https://github.com/user-attachments/assets/b543102c-60f3-4099-af9c-b60b00297b80" />
 
 
 ## Abliterated Uncensored Weights and Tool Queues
